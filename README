@@ -25,8 +25,9 @@ n -> m -> y st-keyboard_select-20250816-a1193c1.diff
 
 y st-expected-anysize-0.9.diff
 y st-desktopentry-0.8.5.diff
-n -> m -> y st-glyph-wide-support-20230701-5770f2f.diff
 
+n -> m -> y st-glyph-wide-support-20230701-5770f2f.diff
+n -> m -> y st-swapmouse-0.8.4.diff
 
 Requirements
 ------------
